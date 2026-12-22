@@ -1,4 +1,4 @@
-module dut()
+module dut();
   integer a,b,sum;
   intial begin()
   a=10;
